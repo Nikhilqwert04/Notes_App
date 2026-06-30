@@ -1,10 +1,9 @@
-//server ko start karna 
-const app = require("./src/app");
+require("dotenv").config();
+const  app = require("./src/app")
+const connectdb = require("./src/db/db")
 
-
-
-
+connectdb();
 
 app.listen(3000,()=>{
-    console.log("Server Live at port 3000 ...");
+    console.log("Server running at port 3000")
 })

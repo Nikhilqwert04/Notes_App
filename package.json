@@ -6,10 +6,22 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nikhilqwert04/Notes_App.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nikhilqwert04/Notes_App/issues"
+  },
+  "homepage": "https://github.com/Nikhilqwert04/Notes_App#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "@imagekit/nodejs": "^7.8.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "multer": "^2.2.0"
   }
 }
