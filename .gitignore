@@ -74,9 +74,8 @@ web_modules/
 
 # dotenv environment variable files
 .env
-.env.development.local
-.env.test.local
-.env.production.local
+.env.test
+.env.production
 .env.local
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -94,15 +93,14 @@ dist
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
-# https://nextjs.org/blog/next-9-1#public-directory-support
 # public
 
 # vuepress build output
 .vuepress/dist
 
 # vuepress v2.x temp and cache directory
-.vuepress/.temp
-.vuepress/.cache
+.temp
+.cache
 
 # Docusaurus cache and generated files
 .docusaurus
@@ -119,5 +117,5 @@ dist
 # TernJS port file
 .tern-port
 
-# Mac OS specific
+# Mac OS DS_Store
 .DS_Store
